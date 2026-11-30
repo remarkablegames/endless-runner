@@ -16,7 +16,7 @@
     "@babylonjs/core": "9.37.2",
     "@tailwindcss/postcss": "4.3.5",
     "jsx-dom": "8.1.6",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
